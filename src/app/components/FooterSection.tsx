@@ -36,8 +36,8 @@ export function FooterSection() {
             style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 300 }}
           >
             Contact :{" "}
-            <a href="mailto:contact@breache-lord.amour" className="text-[#8ab4f8]/70 hover:text-[#8ab4f8] transition-colors">
-              contact@breache-lord.amour
+            <a href="mailto:breache.fac@gmail.com" className="text-[#8ab4f8]/70 hover:text-[#8ab4f8] transition-colors">
+              breache.fac@gmail.com
             </a>
           </p>
           <p
