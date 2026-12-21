@@ -75,7 +75,7 @@
     "@vitejs/plugin-react": "4.7.0",
     "jsdom": "^29.0.1",
     "tailwindcss": "4.1.12",
-    "vite": "6.3.5",
+    "vite": "6.4.6",
     "vitest": "^4.1.2"
   },
   "peerDependencies": {
@@ -92,7 +92,7 @@
   },
   "pnpm": {
     "overrides": {
-      "vite": "6.3.5"
+      "vite": "6.4.6"
     }
   }
 }
